@@ -1,0 +1,21 @@
+# Never commit case data or outputs
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+tg_output/
+output/
+out/
+*.xlsx
+*.csv
+chat_*.html
+provenance.json
+output_hashes.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

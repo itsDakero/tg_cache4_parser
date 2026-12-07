@@ -28,7 +28,7 @@ You get a spreadsheet, a CSV, and one HTML chat view per conversation.
 
 ### 1. Install Python
 
-- You need **Python 3.9 or newer**.
+- You need **Python 3.10 or newer**.
 - Windows: get it from [python.org](https://www.python.org/downloads/).
   Tick **"Add Python to PATH"** during install.
 

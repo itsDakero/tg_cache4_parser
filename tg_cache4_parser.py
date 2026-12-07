@@ -14,10 +14,6 @@ What it does
   * Writes CSV, XLSX (if openpyxl is installed), one HTML chat view per chat,
     and provenance.json.
 
-The TL layout was derived from a real database (SQLite user_version 173) and is
-validated per row. Rows that fail are still exported, with their plain-column
-values and a decode_status explaining what failed. Nothing is guessed silently.
-
 Usage
   python tg_cache4_parser.py path/to/cache4.db -o output_folder
 """
